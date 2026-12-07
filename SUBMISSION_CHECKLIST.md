@@ -1,22 +1,33 @@
-# Submission checklist — One Line Only: The Late-for-Work Excuse Contest
+# Submission checklist — Late-for-Work Excuse v2
 
-- Slug: u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40
-- Prize: $2 USDC, 1 place (winner-takes-all)
-- Entries close: 7 Dec 2026 22:45 WITA (2026-12-07T14:45:00Z)
-- Result due: 29 Dec 2026 18:45 UTC
-- Entry fee: none (verified null in requirements)
-- Character limit: 120 (verified from the kit's gate in competition.yaml)
-- Entry (92 / 120 chars): "I was on time until my elevator got stuck between floors with a man practicing his trombone."
-- Repo name to create on GitHub: late-for-work-excuse
+- Bounty: https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40
+- Repo: https://github.com/ahmadsantuy/late-for-work-excuse
+- Owner: ahmadsantuy — referral: wsp2r65s
 
-## Judge-brief criteria optimized for (competition.yaml, most important first)
-1. Stays on subject as an excuse for being late, naming the lateness, the workplace or the morning scramble.
-2. Lands a real laugh through a twist, absurd escalation or unexpected comparison — not a pun on "late".
-3. Feels like something a person would actually say at the office door, with one concrete detail.
-4. Tight single line, no setup it cannot pay off in a breath.
-5. Fresh — strays from the usual traffic, alarm clock and flat tyre material.
+## Entry line (105 characters, cap 120)
 
-## Tournament — top 3 of 8 candidates
-1. WINNER (92): "I was on time until my elevator got stuck between floors with a man practicing his trombone." — Names the lateness, the twist is a pure absurd escalation (trombone in a stuck lift), one concrete detail, and it is nowhere near traffic/alarm/tyre.
-2. (107): "Sorry I'm late — my cat staged a sit-in on my laptop during the standup and HR says I can't evict her." — Quotable HR turn, but the cat-at-work setup is a more familiar trope than the trombone.
-3. (117): "The building's fire drill happened twice, and the second time I was the one who pulled it. Accidentally. Allegedly." — Great punchline rhythm, but it reads as a confession of guilt rather than an excuse, and it is three fragments in one line.
+"The lift stopped at floor 9 and opened on a yoga class. I joined in for 20 minutes before anyone noticed."
+
+## Why it fits the judge brief
+
+1. On subject: an excuse for being late to work — the lift, the morning, 20 minutes gone.
+2. Real laugh via absurd escalation: the lift opens on a yoga class and the speaker joins in instead of leaving.
+3. Sounds said at the office door: concrete details sell it (floor 9, yoga class, 20 minutes).
+4. Tight single line: two short sentences, nothing left un-paid-off.
+5. Fresh angle: no traffic, alarm clock, or flat tyre.
+
+## Checks run locally
+
+- [ ] `python3 main.py` exits 0 with MAKEFUN_OUTPUT_DIR set, run from a different cwd
+- [ ] Two runs byte-identical; no entry.txt leaked into the cwd
+- [ ] entry.txt is 106 bytes (105 chars + newline), inside the 1–120 gate
+- [ ] main.py is world-readable (0644)
+- [ ] README carries the three live make.fun badges + a markdown link to make.fun
+- [ ] Repo About verified via the GitHub API before submitting (description + homepage on make.fun + topic makefun)
+
+## Files
+
+- main.py — writes the line to $MAKEFUN_OUTPUT_DIR/entry.txt
+- README.md — entry, badges, how it works
+- SUBMISSION_CHECKLIST.md — this file
+- LICENSE — MIT
